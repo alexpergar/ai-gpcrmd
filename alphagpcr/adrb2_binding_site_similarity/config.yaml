@@ -1,0 +1,10 @@
+paths:
+  outdir: results/adrb2_binding_site_similarity/
+  uniprotid2uniprotname_cache: results/adrb2_binding_site_similarity/cache/uniprotid2uniprotname.json
+  # Absolute path. Edit it to your simulations folder.
+  sims_dir: '/path/to/alphagpcr_simulations/joined_aligned'
+
+uniprotid: p07550  # ADRB2
+distance_to_ligand: 4  # Angstroms
+stride: 10
+sim_length_original: 5000

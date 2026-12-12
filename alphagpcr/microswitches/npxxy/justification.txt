@@ -1,0 +1,7 @@
+Cz-Cz distance: https://pmc.ncbi.nlm.nih.gov/articles/PMC7886328/
+
+"the Y-Y motif as the C-ζ distance between Y219(5.58) and Y326(7.53), which acts as an indicator of the twist of the NPxxY motif and a slight reorientation of TM5."
+
+x1/x2 angle: https://www.nature.com/articles/ncomms5733
+
+"Time dependence of angle χ1 of Y2887.53 during MD simulations of ZMA/A2AR, NECA/A2AR and NECA/A2AR/Gα. (d) Time dependence of angle χ2 of Y2887.53 for the same complexes."

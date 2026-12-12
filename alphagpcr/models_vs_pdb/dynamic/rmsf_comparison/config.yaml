@@ -1,0 +1,7 @@
+paths:
+  outdir: 'results/rmsf/'
+  rmsf_tcl: 'alphagpcr/models_vs_pdb/dynamic/rmsf_comparison/tcl/rmsf.tcl'
+  gpcrmd_sims: '/path/to/gpcrmd_simulations/'  # Absolute path. Edit it to your GPCRmd simulations folder.
+
+states: ['active', 'inactive']
+replicates: [1, 2, 3]

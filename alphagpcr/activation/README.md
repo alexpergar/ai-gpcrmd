@@ -1,0 +1,3 @@
+# Activation state
+
+Classifies the activation state of class A receptors from the TM2–TM6 (2.46–6.37) Cα–Cα distance, using the thresholds in `config.yaml`, in the simulations of the models (`activation.py`), the experimental structures (`activation_pdbs.py`) and the cluster representatives (`activation_clusters.py`). `plot_activation.ipynb` plots the initial state of the models and of the experimental structures, the time spent in each state, and the transitions between states. **Figures:** Supplementary Figure 16 (initial core states of the models, after equilibration and of the experimental structures) and Supplementary Figure 17a–f (time in each state, furthest state reached and state transitions).

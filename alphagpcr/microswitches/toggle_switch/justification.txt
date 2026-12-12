@@ -1,0 +1,7 @@
+X1 rotamer: https://pubmed.ncbi.nlm.nih.gov/12464114/ or https://www.jbc.org/article/S0021-9258(19)72213-3/fulltext
+
+"Based upon spectroscopic evidence, W6.48 has been proposed to undergo a rotamer switch (chi1 g+ -->trans) upon activation of Rho."
+
+Distance metric to I3.40: https://pmc.ncbi.nlm.nih.gov/articles/PMC8580822/
+
+"In class A, W6×48, earlier suggested to be a rotamer toggle switch12, does not itself undergo a rotamer shift but a helix rotational shift (of 10°) and is approached by I3×40, which has both types of rotation."

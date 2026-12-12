@@ -1,0 +1,3 @@
+# GPR32
+
+Aligns the mAF simulations of GPR32 (`o75388`) to the cryo-EM structure and finds, for each region, the frame with the lowest RMSD: transmembrane backbone (`rmsd_gpr32_tm.py`), extracellular loops (`rmsd_gpr32_ecl.py`), intracellular loops (`rmsd_gpr32_icl.py`) and the side chains of the ligand or of the G protein binding site (`rmsd_gpr32_pocket.py`, the residues are selected in `config.yaml`). `align_gpr32_tm.py` writes the aligned trajectories and `extract_frames.py` extracts frames from them as PDBs. **Figures:** Figure 2d, 2f, 2g and 2h (lowest RMSD of each region to the structure and time within 1 Å of it) and Supplementary Table 6.

@@ -1,0 +1,52 @@
+paths:
+  # Outputs, one folder per step.
+  outdir: results/clustering/generation/
+  outdir_ligand: results/clustering/generation/01_universal_ligand/
+  outdir_rmsd: results/clustering/generation/03_rmsd_pocket/
+  aligned_first_frames_dir: results/clustering/generation/03_rmsd_pocket/aligned_first_frames/
+  outdir_clustering: results/clustering/generation/04_clustering/
+  outdir_closest_pdbs: results/clustering/generation/05_closest_pdbs/
+  outdir_descriptors: results/clustering/generation/06_descriptors/
+  cache_dir: results/clustering/generation/cache/
+
+  # Inputs.
+  classes_json: data/clustering/classes.json  # UniProt name -> GPCR class
+  gpcrdb_pdb_json: data/gpcrdb_pdb_info/data/GPCRdb_structures.json
+  reference_gpcr: data/clustering/static/reference_gpcr/a2a_6gdg_opm_rotated.pdb
+  merged_ligands: data/clustering/static/merged_ligands.pdb  # Ligands of 01 fused into a single PDB (with Chimera)
+  universal_ligand: data/clustering/static/dense_ligand_7.pdb  # Output of 02
+  universal_ligand_with_reference: data/clustering/static/univlig_7_with_ref_6gdg.pdb
+  rmsd_matrix_file: results/clustering/generation/03_rmsd_pocket/rmsd_universal_pocket.csv  # Output of 03 (all jobs joined)
+  rmsd_additional_file: results/clustering/generation/03_rmsd_pocket/rmsd_universal_pocket_additional.csv
+  descriptors_csv: results/clustering/generation/06_descriptors/descriptors_iso05_maxalpha20.csv
+  pockets_folder: results/clustering/generation/06_descriptors/pocket_test/
+  # Absolute path. Edit it to your simulations folder.
+  sims_dir: '/path/to/alphagpcr_simulations/joined_aligned'
+
+# Frames are taken every `stride` frames from the 3 replicates.
+stride: 25
+
+software:
+  mdpocket: 'mdpocket'
+
+# 03_get_rmsd_pocket.py
+rmsd_pocket:
+  exclude_loops: false
+  distance_to_universal_ligand: 2.5  # Angstroms
+  sim_length_original: 5000
+
+# 04_cluster.py and 05_extract_cluster_frames.py
+clustering:
+  eps: 3
+  min_samples: 16
+  outfile_suffix: all
+
+extract_cluster_frames:
+  n_frames: 5000  # 1 us
+
+# 06_descriptors/
+descriptors:
+  isovalue: 0.5
+  max_alpha_size: 20
+  distance_univ_lig_threshold: 2.0
+  tm_residues_ref: '1-34,39-69,73-108,117-142,173-213,219-259,266-291'  # A2a TM residues selection

@@ -1,0 +1,7 @@
+paths:
+  list_of_pdbs: 'results/maf_performance/00_list_of_pdbs/all_pdbs.csv'
+  outdir: 'results/maf_performance/01_rmsd'
+  aligned_pdbs_dir: 'results/maf_performance/01_rmsd/aligned_pdbs/'
+
+states: ['active', 'inactive']
+segments: ['ecl1', 'ecl2', 'ecl3', 'icl1', 'icl2', 'icl3']

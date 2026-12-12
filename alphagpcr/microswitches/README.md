@@ -1,0 +1,3 @@
+# Microswitches
+
+Measures four canonical class A activation microswitches (ionic lock R3.50–E6.30, toggle switch W6.48–I3.40, NPxxY Y7.53–Y5.58 and PIF motif P5.50–F6.44) in the simulations (`<name>.py`), in the initial models (`<name>_models.py`) and in the experimental structures (`<name>_pdbs.py`), with one folder per microswitch. Each `plot_<name>.ipynb` compares the distributions sampled in the simulations and the values of the initial models with the experimental structures, and `justification.txt` gives the reference of the distance definition. **Figures:** Supplementary Figure 6 (initial models vs experimental structures) and Supplementary Figure 8 (microswitch space sampled by the simulations); the receptors and PDBs used are listed in Supplementary Table 10.

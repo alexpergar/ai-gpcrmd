@@ -1,0 +1,7 @@
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10695015/
+	
+Among the PIF residues that are in direct contact with each other, Ile/Val3.40 moves away from Pro5.50 and Phe6.44 as shown by their larger backbone-Cα or sidechain-COM distances in the active state.
+
+Except for M3R and 5HT5AR, the sidechain-COM distance between Pro5.50 and Phe6.44 becomes smaller in the active state 
+
+https://pubs.acs.org/doi/10.1021/acs.jcim.3c00805

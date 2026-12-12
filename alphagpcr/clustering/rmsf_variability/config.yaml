@@ -1,0 +1,4 @@
+paths:
+  outdir: 'results/rmsf_clusters/'
+  clustering_csv: 'results/clustering/generation/04_clustering/clustering_uniprot_data_all.csv'
+  pdbs_dir: 'results/clustering/generation/05_closest_pdbs/'

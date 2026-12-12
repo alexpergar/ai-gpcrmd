@@ -1,0 +1,32 @@
+paths:
+  root_dir: '.'
+  sims_dir: '/path/to/alphagpcr_simulations/updated_set'  # Absolute path. Edit it to your simulations folder.
+  data_dir: 'data/'
+  results: 'results/'
+  annotations_dir: 'data/gpcrdb_residues/data/'
+  gpcr_list: 'data/gpcr_list/data/gpcrs.csv'
+  gpcrdb_structures_list: 'data/gpcrdb_structures_list/data/'
+  pdbs: 'data/pdbs/data/'
+  tmp: '/tmp/'
+  clusters_pdbs: 'results/clustering/generation/05_closest_pdbs/'
+
+software:
+  chimera: 'chimera'
+
+configs:
+  coverage: 'alphagpcr/coverage/config.yaml'
+  opening: 'alphagpcr/opening/config.yaml'
+  gpr32: 'alphagpcr/gpr32/config.yaml'
+  loops: 'alphagpcr/loops/config.yaml'
+  models_vs_pdb_static: 'alphagpcr/models_vs_pdb/static/config.yaml'
+  models_vs_pdb_dynamic: 'alphagpcr/models_vs_pdb/dynamic/rmsf_comparison/config.yaml'
+  ionic_lock: 'alphagpcr/microswitches/ionic_lock/config.yaml'
+  toggle_switch: 'alphagpcr/microswitches/toggle_switch/config.yaml'
+  pif_motif: 'alphagpcr/microswitches/pif_motif/config.yaml'
+  npxxy: 'alphagpcr/microswitches/npxxy/config.yaml'
+  opening_pdb_crystals: 'alphagpcr/models_vs_pdb/dynamic/opening_pdb_crystals/config.yaml'
+  activation: 'alphagpcr/activation/config.yaml'
+  tm_backbone_rmsd: 'alphagpcr/clustering/tm_backbone_rmsd/config.yaml'
+  rmsf_variability: 'alphagpcr/clustering/rmsf_variability/config.yaml'
+  adrb2_binding_site_similarity: 'alphagpcr/adrb2_binding_site_similarity/config.yaml'
+  clustering_generation: 'alphagpcr/clustering/generation/config.yaml'

@@ -1,0 +1,8 @@
+paths:
+  outdir: results/loops/
+  models_outfile: results/loops/loops_maf.csv
+  pdbs_outfile: results/loops/loops_pdb.csv
+
+states: ['active', 'inactive']
+segments: ['ecl1', 'ecl2', 'ecl3', 'icl1', 'icl2', 'icl3', 'n-term', 'c-term']
+bw_to_check: ['1.50', '2.50', '3.50', '4.50', '5.50', '6.50', '7.50']

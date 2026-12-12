@@ -1,0 +1,6 @@
+paths:
+  outdir: 'results/rmsd_tm_clusters'
+
+states: ['active', 'inactive']
+replicates: [1, 2, 3]
+stride: 25

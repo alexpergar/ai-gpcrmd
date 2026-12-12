@@ -1,0 +1,7 @@
+paths:
+  outdir: 'results/microswitches/pif_motif'
+
+states: ['active', 'inactive']
+
+replicates: [1, 2, 3]
+stride: 10

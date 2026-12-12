@@ -1,0 +1,3 @@
+Distance metric: https://www.pnas.org/doi/10.1073/pnas.0811065106
+
+"The distance between the Cα atoms of Arg3.50 and Glu6.30 (which we refer to as the Cα–Cα distance) and the minimum distance between a guanidinium nitrogen atom of Arg3.50 and a carboxylate oxygen atom of Glu6.30 (the N–O distance) are listed in Table 1). for several GPCR crystal structures."

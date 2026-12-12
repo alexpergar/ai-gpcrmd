@@ -1,0 +1,7 @@
+paths:
+  outdir: 'results/microswitches/npxxy'
+
+states: ['active', 'inactive']
+
+replicates: [1, 2, 3]
+stride: 10

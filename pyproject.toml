@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "alphagpcr"
+version = "1.0.0"
+description = "Analysis code for the structural characterization of the AI-seeded GPCRome molecular dynamics simulations."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "networkx",
+    "plotly",
+    "requests",
+    "pyyaml",
+    "biopython",
+    "MDAnalysis>=2.6.1",
+    "mdtraj",
+]
+
+[project.optional-dependencies]
+# To open and run the plotting notebooks.
+notebooks = ["jupyterlab", "ipykernel"]
+
+[tool.setuptools.packages.find]
+include = ["alphagpcr*"]

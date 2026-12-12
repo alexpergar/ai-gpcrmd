@@ -1,0 +1,23 @@
+paths:
+  outdir: 'results/activation/'
+  structures_json: 'data/gpcrdb_structures_list/all_structures.json'
+
+states: ['active', 'inactive']
+
+replicates: [1, 2, 3]
+stride: 10
+activation_residues:
+  A: ['2.46', '6.37']
+  B1: ['2.46', '6.37']
+  C: ['2.46', '6.37']
+  F: ['2.44', '6.31']
+
+# Distance thresholds (Angstrom) to assign a global state from the activation
+# distance. Only defined for class A.
+#   distance > act_inter            -> active
+#   inact_inter <= distance <= act_inter -> intermediate
+#   distance < inact_inter          -> inactive
+activation_thresholds:
+  A:
+    act_inter: 16.613
+    inact_inter: 13.678

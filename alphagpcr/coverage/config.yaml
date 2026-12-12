@@ -1,0 +1,3 @@
+paths:
+  outdir: results/coverage/
+  outfile: results/coverage/coverage.csv
